@@ -26,11 +26,11 @@ I trained a classifier using pretrained MobileNetV2 with its original layers fro
 
 I also tested the transfer learning model on a new ballpen photo that was not included in the dataset. The model correctly classified it as a ballpen with a displayed confidence of 100%.
 
-## 4. Tools and Assistance
+## 5. Tools and Assistance
 
 - **Google Colab:** Used to execute the notebook.
 - **Python, TensorFlow/Keras, NumPy, Matplotlib, and Pillow:** Used for image processing, model training, and visualization.
 - **ChatGPT (OpenAI):** Used to help understand CNN and Vision Transformer concepts, complete notebook TODOs, explain code, and interpret model outputs .
 
 All photographs were taken by me. I performed the experiments and reviewed the results using my own dataset.
-
+c
