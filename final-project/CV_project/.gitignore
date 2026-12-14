@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.cache
+training/datasets/
+training/runs/
+training/yolo11n.pt
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/local.properties
+android/**/build/

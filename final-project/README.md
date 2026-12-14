@@ -30,7 +30,7 @@ This project treats the problem as a computer vision task: first **find where th
 - **Objective 2:** Combine detection with OCR and CEFR vocabulary levels so that only words above the reader's chosen level are flagged, with a definition available on tap.
 - **Objective 3:** Deploy the whole pipeline on an Android phone that works fully offline on top of any reader app, with detection under one second per page. *Achieved: about 327 ms on a Galaxy A55 (debug build).*
 
-![Problem Demo](training/results/test3/result.jpg)  
+![Problem Demo](CV_project/training/results/test3/result.jpg)  
 *Prototype output: detected text regions on a manhwa page, with difficult words flagged for a B1 reader.*
 
 ## Related Work
@@ -108,8 +108,8 @@ All values are on the held-out test set (192 images).
 ![Confusion Matrix](images/confusion_matrix.png)
 
 ### Demo
-![Detection Demo](demo/detection.gif)  
-[Video: [CSC173_Quinlob_Final.mp4](demo/CSC173_Quinlob_Final.mp4)]
+![Detection Demo](CV_project/demo/detection.gif)  
+[Video: [CSC173_Quinlob_Final.mp4](CV_project/demo/CSC173_Quinlob_Final.mp4)]
 
 ## Discussion
 - **Strengths:**
@@ -143,8 +143,8 @@ Future directions:
 ## Installation
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/sealtux/Malsseum-Scan.git
-   cd Malsseum-Scan
+   git clone https://github.com/sealtux/CSC173.git
+   cd CSC173/final-project/CV_project
    ```
 2. **Python side (training and prototype):**
    ```bash
@@ -153,16 +153,16 @@ Future directions:
    pip install -r training/requirements.txt
    cd training
    ```
-   - Trained weights are included: `training/models/train/weights/best.pt` and `best.tflite`.
-   - To retrain, download the dataset from Roboflow ([manhwa-system_box v5](https://universe.roboflow.com/manhwadev/manhwa-system_box/dataset/5)) in YOLO format into `training/datasets/images/`, then run the training snippet above.
-   - The CEFR-J and Octanove word lists go in `training/datasets/words/`; run `python make_definitions.py` to build `definitions.csv`.
+   - Trained weights are included: `CV_project/training/models/train/weights/best.pt` and `best.tflite`.
+   - To retrain, download the dataset from Roboflow ([manhwa-system_box v5](https://universe.roboflow.com/manhwadev/manhwa-system_box/dataset/5)) in YOLO format into `CV_project/training/datasets/images/`, then run the training snippet above.
+   - The CEFR-J and Octanove word lists go in `CV_project/training/datasets/words/`; run `python make_definitions.py` to build `definitions.csv`.
    - Run the prototype on a test image with `prototype.py` (see the top of the file for usage).
 3. **Android app:**
-   - Open the `android/` folder in Android Studio and press **Run**. Requires Android 8.0+ (API 26).
-   - The model, word lists and definitions are already bundled in `android/app/src/main/assets/`.
+   - Open the `CV_project/android/` folder in Android Studio and press **Run**. Requires Android 8.0+ (API 26).
+   - The model, word lists and definitions are already bundled in `CV_project/android/app/src/main/assets/`.
    - On first launch, allow "Display over other apps" and screen capture, choose your reading level, tap **START SCANNING**, open your reader app, and tap the floating **SCAN** button.
 
-**training/requirements.txt:**
+**CV_project/training/requirements.txt:**
 ```
 ultralytics
 torch>=2.0
