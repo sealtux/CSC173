@@ -1,0 +1,14 @@
+path: /home/jazrel-xandrei/Documents/Subjects/Intelligent_Systems/computervision_project/training/datasets/images
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names: ['panel_text', 'sfx_sound', 'speech_bubble', 'system_box', 'thinking_bubble', 'title_text']
+
+roboflow:
+  workspace: manhwadev
+  project: manhwa-system_box
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/manhwadev/manhwa-system_box/dataset/5
