@@ -9,3 +9,4 @@ android/.idea/
 android/.kotlin/
 android/local.properties
 android/**/build/
+demo/demo_small.mp4

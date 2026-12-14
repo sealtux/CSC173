@@ -1,0 +1,5 @@
+ultralytics
+torch>=2.0
+opencv-python
+easyocr
+nltk
