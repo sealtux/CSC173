@@ -108,8 +108,10 @@ All values are on the held-out test set (192 images).
 ![Confusion Matrix](images/confusion_matrix.png)
 
 ### Demo
-![Detection Demo](CV_project/demo/detection.gif)  
-[Video: [CSC173_Quinlob_Final.mp4](CV_project/demo/CSC173_Quinlob_Final.mp4)]
+
+https://github.com/user-attachments/assets/1101302f-b105-4bcd-a9ae-eae4550e0b58
+
+
 
 ## Discussion
 - **Strengths:**
