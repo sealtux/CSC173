@@ -107,10 +107,9 @@ All values are on the held-out test set (192 images).
 
 ![Confusion Matrix](images/confusion_matrix.png)
 
-### Demo
+### Presentation + Demo
 
-https://github.com/user-attachments/assets/1101302f-b105-4bcd-a9ae-eae4550e0b58
-
+https://www.youtube.com/watch?v=2lwROILa5rA
 
 
 ## Discussion
